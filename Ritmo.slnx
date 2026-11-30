@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Ritmo.Api/Ritmo.Api.csproj" />
+    <Project Path="src/Ritmo.Domain/Ritmo.Domain.csproj" />
+    <Project Path="src/Ritmo.Infrastructure/Ritmo.Infrastructure.csproj" />
+    <Project Path="src/Ritmo.Tests/Ritmo.Tests.csproj" />
+  </Folder>
+</Solution>

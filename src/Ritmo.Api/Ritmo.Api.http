@@ -1,0 +1,6 @@
+@Ritmo.Api_HostAddress = http://localhost:5200
+
+GET {{Ritmo.Api_HostAddress}}/api/health
+Accept: text/plain
+
+###
